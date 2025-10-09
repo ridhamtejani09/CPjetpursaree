@@ -1,0 +1,6 @@
+project_id = "nfjxumsjvomvmbxuoptx"
+
+[functions]
+
+[[functions.functions]]
+name = "send-email"

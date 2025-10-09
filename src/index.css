@@ -1,0 +1,222 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Jetpur Sarees Marketplace Design System - Traditional & Elegant */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* Traditional Color Palette */
+    --background: 42 26% 97%; /* Warm cream */
+    --foreground: 210 22% 15%; /* Deep charcoal */
+
+    --card: 42 26% 98%;
+    --card-foreground: 210 22% 15%;
+
+    --popover: 42 26% 98%;
+    --popover-foreground: 210 22% 15%;
+
+    /* Traditional Deep Blue as Primary */
+    --primary: 210 50% 20%; /* Deep traditional blue */
+    --primary-foreground: 42 26% 97%;
+
+    /* Warm Gold as Secondary */
+    --secondary: 45 95% 55%; /* Rich gold */
+    --secondary-foreground: 210 22% 15%;
+
+    /* Soft Traditional Muted */
+    --muted: 42 20% 94%;
+    --muted-foreground: 210 15% 45%;
+
+    /* Maroon Accent */
+    --accent: 355 85% 25%; /* Deep maroon */
+    --accent-foreground: 42 26% 97%;
+
+    /* Heritage-inspired additional colors */
+    --cream: 42 26% 97%;
+    --gold: 45 95% 55%;
+    --maroon: 355 85% 25%;
+    --traditional-blue: 210 50% 20%;
+    --soft-gold: 45 80% 85%;
+    --warm-white: 42 20% 99%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--traditional-blue)), hsl(var(--maroon)));
+    --gradient-card: linear-gradient(145deg, hsl(var(--warm-white)), hsl(var(--cream)));
+    --gradient-gold: linear-gradient(135deg, hsl(var(--gold)), hsl(var(--soft-gold)));
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 42 26% 97%;
+
+    --border: 42 15% 88%;
+    --input: 42 15% 92%;
+    --ring: 45 95% 55%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+/* Traditional Pattern Backgrounds */
+  .paisley-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23d4af37' fill-opacity='0.05'%3E%3Cpath d='M20 20c0-5.5-4.5-10-10-10s-10 4.5-10 10 4.5 10 10 10c2.5 0 4.8-0.9 6.6-2.4C14.8 25.1 13.5 22.7 13.5 20c0-3.6 2.9-6.5 6.5-6.5z'/%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  .geometric-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23800020' fill-opacity='0.03'%3E%3Cpath d='M30 30l15-15v30l-15-15zm0 0l-15 15h30l-15-15z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-['Inter'];
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-['Playfair_Display'] font-medium;
+  }
+}
+
+@layer components {
+  /* Traditional Button Variants */
+  .btn-hero {
+    @apply bg-gradient-to-r from-secondary to-accent text-accent-foreground hover:shadow-lg hover:scale-105 transition-all duration-300 rounded-lg px-8 py-3 font-medium;
+  }
+
+  .btn-traditional {
+    @apply bg-primary text-primary-foreground hover:bg-primary/90 border border-primary/20 rounded-lg px-6 py-2.5 font-medium transition-all duration-200;
+  }
+
+  .btn-outline-gold {
+    @apply border-2 border-secondary text-secondary hover:bg-secondary hover:text-secondary-foreground rounded-lg px-6 py-2.5 font-medium transition-all duration-200;
+  }
+
+  /* Card Styles */
+  .card-traditional {
+    @apply bg-gradient-to-br from-card to-cream border border-border rounded-xl shadow-sm hover:shadow-lg transition-all duration-300;
+  }
+
+  .card-product {
+    @apply card-traditional overflow-hidden cursor-pointer hover:scale-[1.02];
+  }
+
+  .card-manufacturer {
+    @apply card-traditional p-6 text-center hover:shadow-xl;
+  }
+
+  /* Traditional Decorative Elements */
+  .decorative-border {
+    @apply relative before:absolute before:top-0 before:left-1/2 before:transform before:-translate-x-1/2 before:w-20 before:h-1 before:bg-gradient-to-r before:from-secondary before:to-accent before:rounded-full;
+  }
+
+  .section-divider {
+    @apply w-24 h-1 bg-gradient-to-r from-secondary to-accent mx-auto rounded-full;
+  }
+
+  /* Heritage Typography */
+  .heading-traditional {
+    @apply font-['Playfair_Display'] text-foreground font-semibold;
+  }
+
+  .text-traditional {
+    @apply font-['Inter'] text-muted-foreground leading-relaxed;
+  }
+
+  /* Navigation Styles */
+  .nav-link {
+    @apply text-foreground hover:text-secondary font-medium transition-colors duration-200 relative;
+  }
+
+  .nav-link::after {
+    @apply content-[''] absolute bottom-0 left-0 w-0 h-0.5 bg-secondary transition-all duration-300;
+  }
+
+  .nav-link:hover::after {
+    @apply w-full;
+  }
+
+  /* Animation Classes */
+  .fade-in-up {
+    animation: fadeInUp 0.6s ease-out forwards;
+  }
+
+  .stagger-children > * {
+    opacity: 0;
+    animation: fadeInUp 0.6s ease-out forwards;
+  }
+
+  .stagger-children > *:nth-child(1) { animation-delay: 0.1s; }
+  .stagger-children > *:nth-child(2) { animation-delay: 0.2s; }
+  .stagger-children > *:nth-child(3) { animation-delay: 0.3s; }
+  .stagger-children > *:nth-child(4) { animation-delay: 0.4s; }
+  .stagger-children > *:nth-child(5) { animation-delay: 0.5s; }
+  .stagger-children > *:nth-child(6) { animation-delay: 0.6s; }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
